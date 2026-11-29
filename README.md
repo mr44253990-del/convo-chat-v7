@@ -1,5 +1,11 @@
 # Convo Chat v7.0 (ফায়ারচ্যাট) — Setup & Configuration Guide
 
+> **⚠️ Archived / mirror — এই রেপোতে আর কাজ হবে না।**
+> Convo Chat v7-এর আসল কাজ এখন https://github.com/mr44253990-del/convo-chat-all রেপোতে চলছে — Phase A (লঞ্চ ক্র্যাশ + সিগনেচার) `feature/v7.1-crash` ব্রাঞ্চে। এই রেপো শুধু v7.0.0 (versionCode 76) পর্যন্ত একটি মিরর/স্ন্যাপশট — নতুন কমিট, Issue বা Pull Request এখানে নেওয়া হবে না।
+> - নতুন কাজ / Issue / PR: `convo-chat-all` → branch `feature/v7.1-crash`
+> - সর্বশেষ release APK ও build: `convo-chat-all`-এর Actions → Android Release CI
+> - সেটআপ: `convo-chat-all` রেপোর `docs/SETUP-SECRETS.md` দেখুন
+
 > **v7.0 (Phase 0 done):** Android-only — there is **no web version**. Package is `com.ebchat` (versionCode 76, versionName `7.0.0`). Admin access is a Firebase Custom Claim (`admin: true`) set server-side, never an e-mail address. Fake profiles are gone. `google-services.json` is **not** in this repo — see [docs/SETUP-SECRETS.md](docs/SETUP-SECRETS.md) for secrets setup.
 
 ## Premium Aurora UI
